@@ -56,6 +56,15 @@ call :run cogs publish-sphinx "%MODEL_ROOT%" "%DDI_OUTPUT_ROOT%\sphinx" %DOT_OPT
 echo C#
 call :run cogs publish-cs "%MODEL_ROOT%" "%DDI_OUTPUT_ROOT%\csharp" --overwrite || goto :fail
 
+echo Typescript
+call :run cogs publish-ts "%MODEL_ROOT%" "%DDI_OUTPUT_ROOT%\typescript" --overwrite || goto :fail
+
+echo Python
+call :run cogs publish-py "%MODEL_ROOT%" "%DDI_OUTPUT_ROOT%\python" --overwrite || goto :fail
+
+echo Python Pydantic
+call :run cogs publish-py "%MODEL_ROOT%" "%DDI_OUTPUT_ROOT%\python-pydantic" --flavor pydantic --overwrite || goto :fail
+
 echo Build Sphinx
 REM Invoke the selected Python directly, without relying on make discovery.
 call :run "%COGS_PYTHON%" -m sphinx -M dirhtml "%DDI_OUTPUT_ROOT%\sphinx\source" "%DDI_OUTPUT_ROOT%\sphinx\build" || goto :fail
