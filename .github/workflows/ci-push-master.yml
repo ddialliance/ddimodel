@@ -73,7 +73,7 @@ jobs:
       run: |
         $ErrorActionPreference = 'Stop'
         $artifacts = @(& ./build/get-published-artifacts.ps1 -Slug $env:DDI_MODEL_SLUG)
-        $activeDirectories = @('xsd', 'json', 'rdf', 'uml', 'dctap', 'linkml', 'graphql', 'csharp', 'sphinx')
+        $activeDirectories = @('xsd', 'json', 'rdf', 'uml', 'dctap', 'linkml', 'graphql', 'csharp', 'sphinx', 'typescript', 'python', 'python-pydantic')
         $requiredFiles = @($artifacts | ForEach-Object { Join-Path $_.Directory $_.FileName })
         $requiredFiles += @(
           "linkml/$env:DDI_MODEL_SLUG.linkml.yml"
