@@ -3,4 +3,4 @@ LevelName,langString,0,n,"Name of a level in a code scheme. This should be short
 Description,langString,0,n,A description of the code Level.,,,,,,,,,,,ddi:reusable:3_3,e,
 CategoryRelationship,string,0,1,"Describes the relationships among categories at that respective level. Possible values are either Nominal, Ordinal, or Interval. Note that different levels may have different types of relationships within the same hierarchy. For example, Level 1 items may be ordinal and Level 2 (the children of Level 1 items) may be nominal.",,,,,Nominal Ordinal Interval Ratio Continuous,,,,,,ddi:logicalproduct:3_3,e,
 IntervalIncrement,BasicIncrementType,0,1,Identifies the interval between each value of the codes at this level. Used only for codes with interval relationship.,,,,,,,,,,,ddi:logicalproduct:3_3,e,
-LevelNumber,nonNegativeInteger,1,1,Designated identifier for the level; generally increases as the level of indention for nesting increases.,,,,,,,,,,,,a,
+LevelNumber,nonNegativeInteger,1,1,Designated identifier for the level; generally increases as the level of indentation for nesting increases.,,,,,,,,,,,,a,
