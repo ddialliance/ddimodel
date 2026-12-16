@@ -20,4 +20,4 @@ UnitTypeReference,UnitType,0,1,"Reference to the unit type containing a descript
 VariableRepresentation,VariableRepresentationType,0,1,"Describes the representation of the variable in the data set, including allowed content, data typing, and computation information.",,,,,,,,,,,ddi:logicalproduct:3_3,e,
 IsTemporal,boolean,0,1,"Set to ""true"" if the variable relays time-related information (date, time, season, relative time, etc.).",,,,,,,,,,,,a,
 IsGeographic,boolean,0,1,"Set to ""true"" if the variable relays geographic information, i.e., geographic code, area name, relative location, etc.",,,,,,,,,,,,a,
-IsWeight,boolean,0,1,"Set to ""true"" if the variable is used a weight when analyzing data within the data set. If set to true provide a reference to the Applied Usage of the appropriate Processing Event Weight using WeightingAppliedUsage.",,,,,,,,,,,,a,
+IsWeight,boolean,0,1,"Set to ""true"" if the variable is used as a weight when analyzing data within the data set. If set to true provide a reference to the Applied Usage of the appropriate Processing Event Weight using WeightingAppliedUsage.",,,,,,,,,,,,a,
